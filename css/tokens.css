@@ -1,0 +1,60 @@
+/* ============================================================
+   PIZZARIA DO DENIN — Design Tokens
+   "Sabor de Verdade, Preço de Amigo"
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,500;0,600;0,700;0,800;1,700&display=swap');
+
+:root {
+  /* PALETTE */
+  --vermelho-primario: #C0392B;
+  --vermelho-escuro:   #922B21;
+  --amarelo-mostarda:  #F1C40F;
+  --preto-profundo:    #1A1A1A;
+  --creme-fundo:       #FDF6E3;
+  --branco:            #FFFFFF;
+
+  /* SEMANTIC */
+  --bg:          var(--creme-fundo);
+  --fg1:         var(--preto-profundo);
+  --fg2:         #4A4A4A;
+  --fg3:         #8A8A8A;
+  --price:       var(--vermelho-primario);
+  --accent:      var(--amarelo-mostarda);
+  --whatsapp:    #25D366;
+  --whatsapp-dark: #1EBE5A;
+  --star:        var(--amarelo-mostarda);
+  --hairline:        rgba(26,26,26,.12);
+  --hairline-strong: rgba(26,26,26,.22);
+
+  /* FONTS */
+  --font-display: 'Bebas Neue', Impact, sans-serif;
+  --font-body:    'Montserrat', system-ui, -apple-system, sans-serif;
+
+  /* SPACING (8pt) */
+  --sp-1:4px;  --sp-2:8px;  --sp-3:12px; --sp-4:16px;
+  --sp-5:24px; --sp-6:32px; --sp-7:48px; --sp-8:64px; --sp-9:96px;
+
+  /* RADII */
+  --r-sm:  8px;
+  --r-md:  14px;
+  --r-lg:  20px;
+  --r-xl:  28px;
+  --r-pill:999px;
+
+  /* SHADOWS */
+  --shadow-sm:  0 1px 2px rgba(26,26,26,.08), 0 2px 6px rgba(26,26,26,.06);
+  --shadow-md:  0 6px 18px rgba(26,26,26,.12);
+  --shadow-lg:  0 16px 40px rgba(26,26,26,.18);
+  --shadow-red: 0 10px 26px rgba(192,57,43,.32);
+  --shadow-wa:  0 10px 26px rgba(37,211,102,.38);
+
+  /* BORDERS */
+  --border-ink: 3px solid var(--preto-profundo);
+
+  /* MOTION */
+  --ease-out: cubic-bezier(.22,1,.36,1);
+  --ease-pop: cubic-bezier(.34,1.56,.64,1);
+  --dur-fast: 140ms;
+  --dur:      240ms;
+}

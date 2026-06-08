@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pizzaria-do-denin",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["serve", "-p", "3456", "C:\\Users\\Rubens\\Documents\\GitHub\\pizzaria-do-denin"],
+      "port": 3456
+    }
+  ]
+}
