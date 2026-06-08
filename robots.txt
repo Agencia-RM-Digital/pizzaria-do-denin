@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pizzariadodenin.com.br/sitemap.xml
+Sitemap: https://pizzaria-do-denin.vercel.app/sitemap.xml
