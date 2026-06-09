@@ -121,7 +121,7 @@
             {"@type":"OfferCatalog","name":"Pizzas Tradicionais"},
             {"@type":"OfferCatalog","name":"Pizzas Especiais"},
             {"@type":"OfferCatalog","name":"Pizzas Doces"},
-            {"@type":"OfferCatalog","name":"Combos Família"}
+            {"@type":"OfferCatalog","name":"Promoção — 2 Grandes Ganhe 1 Broto"}
           ]
         }
       },
@@ -141,7 +141,7 @@
           {
             "@type":"Question",
             "name":"Quais os tamanhos de pizza disponíveis na Pizzaria do Denin?",
-            "acceptedAnswer":{"@type":"Answer","text":"Temos 4 tamanhos: Broto (4 pedaços, ideal para 1 pessoa), Média (6 pedaços, 2 pessoas), Grande (8 pedaços, 3–4 pessoas) e GG (12 pedaços, para a família toda)."}
+            "acceptedAnswer":{"@type":"Answer","text":"Temos 2 tamanhos: Individual 25cm (1 pessoa) e Grande 35cm (família, 2 a 4 pessoas). Promoção: peça 2 Pizzas Grandes e ganhe 1 Pizza Broto de brinde!"}
           },
           {
             "@type":"Question",
@@ -151,7 +151,7 @@
           {
             "@type":"Question",
             "name":"Qual o preço das pizzas na Pizzaria do Denin?",
-            "acceptedAnswer":{"@type":"Answer","text":"Nossas pizzas começam em R$ 40 no tamanho Média. Tradicionais de R$ 40 a R$ 48, especiais de R$ 50 a R$ 58 e pizzas doces de R$ 42 a R$ 48. Combo Família por R$ 89."}
+            "acceptedAnswer":{"@type":"Answer","text":"Temos pizzas Individual 25cm e Grande 35cm. Confira os preços no cardápio em pizzaria-do-denin.vercel.app/cardapio.html ou peça pelo Anota.ai. Promoção: 2 Pizzas Grandes = 1 Broto de brinde!"}
           },
           {
             "@type":"Question",
@@ -280,9 +280,9 @@
             <span class="cat-range">A partir de R$ 42</span>
           </a>
           <a href="cardapio.html#combos" class="category-card" role="listitem">
-            <span class="cat-icon cat-icon--dark" aria-hidden="true"><i class="ph-fill ph-users-three"></i></span>
-            <span class="cat-name">Combos</span>
-            <span class="cat-range">A partir de R$ 64</span>
+            <span class="cat-icon cat-icon--dark" aria-hidden="true"><i class="ph-fill ph-gift"></i></span>
+            <span class="cat-name">Promoção</span>
+            <span class="cat-range">2 Grandes = 1 Broto grátis</span>
           </a>
         </div>
       </div>
@@ -358,14 +358,15 @@
     <section class="section" id="combo" aria-label="Promoção Combo da Família">
       <div class="container">
         <div class="promo-card">
-          <span class="promo-tag">🔥 Promoção da semana</span>
-          <h2 class="promo-title">Combo da Família</h2>
-          <p class="promo-sub">Pizza GG (12 fatias) + Bebida 2L + Borda Recheada</p>
-          <div class="promo-price">R$ 89</div>
-          <p class="promo-desc">Suficiente para a família toda curtir a sexta-feira. A gente cuida do resto!</p>
-          <a href="https://wa.me/5512988274354?text=Olá!%20Quero%20pedir%20o%20Combo%20Família%20por%20R$%2089."
-             class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer" style="max-width:360px;margin:0 auto">
-            <i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i> Pedir o Combo pelo WhatsApp
+          <span class="promo-tag">🎉 Promoção especial</span>
+          <h2 class="promo-title">Leve 2 Grandes,<br>Ganhe 1 Broto!</h2>
+          <p class="promo-sub">Peça 2 Pizzas Grandes (35cm) e ganhe</p>
+          <div class="promo-price" style="font-size:clamp(48px,10vw,88px);line-height:1">1 Pizza<br>Broto</div>
+          <p class="promo-sub" style="margin-top:6px">de brinde! 🍕</p>
+          <p class="promo-desc">A promoção ideal pro fim de semana em família. Escolhe os sabores que quiser!</p>
+          <a href="https://wa.me/5512988274354?text=Olá!%20Quero%20aproveitar%20a%20promoção%3A%202%20Pizzas%20Grandes%20e%20ganho%201%20Broto%20de%20brinde!"
+             class="btn btn--whatsapp btn--full" target="_blank" rel="noopener noreferrer" style="max-width:380px;margin:0 auto">
+            <i class="ph-fill ph-whatsapp-logo" aria-hidden="true"></i> Pedir e Aproveitar a Promoção
           </a>
         </div>
       </div>
@@ -474,7 +475,7 @@
           </article>
           <article class="review-card" itemscope itemtype="https://schema.org/Review">
             <div class="stars-sm" aria-label="5 estrelas" aria-hidden="true">★★★★★</div>
-            <blockquote class="review-text" itemprop="reviewBody">"Melhor pizzaria de São José dos Campos! O Combo Família é perfeito pro final de semana aqui no Dom Pedro. Toda semana a gente pede!"</blockquote>
+            <blockquote class="review-text" itemprop="reviewBody">"Melhor pizzaria de São José dos Campos! A promoção de 2 grandes com broto de brinde é sensacional. Toda semana a gente pede aqui no Dom Pedro!"</blockquote>
             <footer class="review-author" itemprop="author">— Família Silva · Dom Pedro, SJC</footer>
           </article>
         </div>
@@ -527,11 +528,10 @@
 
           <details class="faq-item" role="listitem">
             <summary class="faq-q">Quais os tamanhos de pizza disponíveis?</summary>
-            <p class="faq-a">Temos 4 tamanhos:<br>
-              <strong>Broto</strong> — 4 pedaços, ideal para 1 pessoa<br>
-              <strong>Média</strong> — 6 pedaços, perfeito para 2 pessoas<br>
-              <strong>Grande</strong> — 8 pedaços, ideal para 3–4 pessoas<br>
-              <strong>GG</strong> — 12 pedaços, para a família toda!
+            <p class="faq-a">Temos 2 tamanhos:<br>
+              <strong>Individual · 25cm</strong> — porção individual, perfeita para 1 pessoa<br>
+              <strong>Grande · 35cm</strong> — tamanho família, ideal para 2 a 4 pessoas<br><br>
+              🎉 <strong>Promoção:</strong> peça 2 Pizzas Grandes e ganhe 1 Pizza Broto de brinde!
             </p>
           </details>
 
@@ -542,7 +542,8 @@
 
           <details class="faq-item" role="listitem">
             <summary class="faq-q">Qual o preço das pizzas?</summary>
-            <p class="faq-a">Nossas pizzas começam em <strong>R$ 40</strong> (tamanho Média). Tradicionais de R$ 40 a R$ 48, especiais de R$ 50 a R$ 58 e pizzas doces de R$ 42 a R$ 48. Combo Família com Pizza GG + bebida + borda por R$ 89.</p>
+            <p class="faq-a">Temos pizzas no tamanho <strong>Individual 25cm</strong> e <strong>Grande 35cm</strong>. Confira os preços de cada sabor no nosso <a href="cardapio.html">cardápio completo</a> ou <a href="https://pedido.anota.ai/loja/100-delcia-1?f=msa" target="_blank" rel="noopener">faça seu pedido online</a>.<br><br>
+              🎉 <strong>Promoção:</strong> peça 2 Pizzas Grandes e ganhe 1 Pizza Broto de brinde!</p>
           </details>
 
           <details class="faq-item" role="listitem">
